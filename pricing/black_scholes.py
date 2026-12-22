@@ -26,7 +26,7 @@ def d1_d2(S, K, T, r, sigma):
     """Return d1 and d2.
 
     d1 and d2 are z-scores important to Black-Scholes as it is used to calculate 
-    every other Greek (gamma, vega, etc.)
+    the option's price and all of its Greeks (gamma, vega, etc.)
 
     N(d1) gives the delta for a call; the delta for a put is N(d1) - 1.
 
