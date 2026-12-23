@@ -1,0 +1,18 @@
+[theme]
+base = "dark"
+primaryColor = "#338ced"
+backgroundColor = "#111315"
+secondaryBackgroundColor = "#1a1d21"
+textColor = "#e4e6eb"
+borderColor = "#2a2e34"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+headingFontSizes = ["1.75rem", "1.25rem", "1.1rem"]
+headingFontWeights = 600
+metricValueFontSize = "1.6rem"
+metricValueFontWeight = 500
+baseRadius = "6px"
+showWidgetBorder = true
+showSidebarBorder = true
+
+[client]
+toolbarMode = "viewer"
